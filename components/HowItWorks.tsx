@@ -46,7 +46,7 @@ export default function HowItWorks() {
             <p className="text-slate-600 mb-4 leading-relaxed">
               Antes de ingressar na escola ou hospedagem, todos os cães passam por uma avaliação individual,
               que nos permite conhecer cada aluno de perto e identificar suas necessidades e eventuais
-              dificuldades comportamentais.
+              problemas comportamentais.
             </p>
             <p className="text-slate-600 leading-relaxed">
               É a partir dela que montamos grupos compatíveis para uma convivência segura e saudável,

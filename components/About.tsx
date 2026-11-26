@@ -118,7 +118,7 @@ export default function About() {
             <h3 className="text-xl font-bold text-slate-900 mb-3 sm:mb-4">Nossa missão</h3>
             <p className="text-slate-600 text-sm space-y-3 flex flex-col">
               <span>Proporcionar mais qualidade de vida e bem-estar para os cães e suas famílias.</span>
-              <span>Os problemas comportamentais surgem quando necessidades básicas não são atendidas.</span>
+              <span>Os problemas comportamentais surgem quando necessidades básicas não são supridas.</span>
             </p>
           </motion.div>
 
@@ -130,7 +130,7 @@ export default function About() {
             <h3 className="text-xl font-bold text-slate-900 mb-3 sm:mb-4">Nossa filosofia</h3>
             <p className="text-slate-600 text-sm space-y-3 flex flex-col">
               <span>Criamos o lugar que gostaríamos de encontrar para os nossos próprios cães.</span>
-              <span>Um espaço ético, planejado para a segurança e feito com respeito à individualidade de cada aluno.</span>
+              <span>Um espaço ético, planejado para a segurança e com respeito à individualidade de cada aluno.</span>
             </p>
           </motion.div>
 

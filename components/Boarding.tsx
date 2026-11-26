@@ -55,8 +55,8 @@ export default function Boarding() {
 
               <motion.p variants={item} className="text-base text-slate-600 leading-relaxed">
                 Quartos temáticos amplos e confortáveis, separados de acordo com porte,
-                perfil comportamental e compatibilidade social.
-                <span className="text-sm italic text-slate-500 mt-2 block">* Contamos com quarto exclusivo para cães grandes.</span>
+                nível de energia e compatibilidade social.
+                <span className="text-sm italic text-slate-500 mt-2 block">* Contamos com dormitório exclusivo para cães grandes.</span>
               </motion.p>
             </motion.div>
 
@@ -119,8 +119,8 @@ export default function Boarding() {
 
               <motion.p variants={item} className="hidden lg:block text-lg text-slate-600 leading-relaxed">
                 Quartos temáticos amplos e confortáveis, separados de acordo com porte,
-                perfil comportamental e compatibilidade social. <br />
-                <span className="text-sm italic text-slate-500 mt-2 block">* Contamos com quarto exclusivo para cães grandes.</span>
+                nível de energia e compatibilidade social. <br />
+                <span className="text-sm italic text-slate-500 mt-2 block">* Contamos com dormitório exclusivo para cães grandes.</span>
               </motion.p>
 
               <motion.div variants={item} className="bg-white p-5 sm:p-8 rounded-[28px] sm:rounded-[32px] shadow-sm border border-slate-100 relative overflow-hidden">

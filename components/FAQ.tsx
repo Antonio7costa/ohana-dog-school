@@ -32,7 +32,7 @@ const faqItems: FaqItem[] = [
         <p>Apesar de recebermos muitos cães com problemas comportamentais — desde que esses comportamentos não coloquem em risco a segurança da matilha ou de nossa equipe — e realizarmos um importante trabalho de reabilitação comportamental, esse não é o principal objetivo da escola.</p>
         <p>A Ohana existe para suprir necessidades básicas dos cães que muitas famílias desconhecem ou, devido à rotina do dia a dia, não conseguem atender plenamente.</p>
         <p>Por meio de atividades físicas, estímulos mentais, socialização adequada, enriquecimento ambiental e momentos de descanso, proporcionamos mais qualidade de vida e bem-estar aos nossos alunos.</p>
-        <p>Nosso objetivo é que os cães tenham uma vida mais equilibrada, feliz e saudável, prevenindo o surgimento de muitos problemas comportamentais antes mesmo que eles apareçam.</p>
+        <p>Nosso objetivo é que os cães tenham uma vida mais equilibrada, feliz e saudável, prevenindo problemas comportamentais.</p>
       </div>
     ),
   },
@@ -81,6 +81,7 @@ const faqItems: FaqItem[] = [
             <li>Vacina múltipla (V8 ou V10);</li>
             <li>Vacina antirrábica;</li>
             <li>Vacina contra gripe canina (utilizamos como exigência as vacinas importadas).</li>
+            <li>Utilizamos como exigência as vacinas importadas.</li>
           </ul>
         </div>
 

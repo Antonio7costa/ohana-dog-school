@@ -4,49 +4,140 @@ import { Star, MessageCircleHeart } from "lucide-react";
 import type { Testimonial } from "../types/ui";
 import { motion } from "framer-motion";
 
-// ATENÇÃO: estes depoimentos são de TESTE (placeholders).
-// Antes de publicar o site, troque pelos reais ou remova <Testimonials /> do app/page.tsx.
+// Avaliações reais publicadas no Google (nomes abreviados).
+// Para incluir outra, copie um bloco e preencha id, name e comment.
 const testimonials: Testimonial[] = [
   {
-    id: "t1",
-    name: "Mariana S.",
+    id: "g1",
+    name: "Marina V.",
     rating: 5,
-    comment: "O atendimento foi incrível. Meu cachorro parou de puxar na guia e ficou muito mais confiante.",
+    comment: "A melhor escola e hospedagem de doguinhos! Minha cachorrinha ama os titios Larissa e Otávio e evoluiu muito frequentando a Ohana. Tenho total confiança e indico para todos!",
     avatarUrl: "",
   },
   {
-    id: "t2",
-    name: "Carlos A.",
+    id: "g2",
+    name: "Rubens Z.",
     rating: 5,
-    comment: "Metodologia clara e acompanhamento de verdade. A diferença no comportamento foi visível já nas primeiras semanas.",
+    comment: "Deixei minha cachorrinha hospedada com eles por três dias e fiquei positivamente surpreso. Eles enviam notificações periódicas sobre as atividades que estão sendo feitas no momento, gravam vídeos, pedem autorização antes de fazer alguma coisa que possa desagradar o tutor, enfim, tive uma experiência excelente com o Otávio e a Larissa. Em breve, vou matricular minha cachorrinha na escola para que ela desenvolva um pouco mais suas habilidades sociais. Super recomendo!",
     avatarUrl: "",
   },
   {
-    id: "t3",
-    name: "Patrícia R.",
-    rating: 4,
-    comment: "A equipe é super atenciosa. Me orientaram como agir no dia a dia e ajudou muito na socialização.",
-    avatarUrl: "",
-  },
-  {
-    id: "t4",
-    name: "Fernanda L.",
+    id: "g3",
+    name: "Angélica T.",
     rating: 5,
-    comment: "Levei para banho e fiquei impressionada com o cuidado. Ambiente organizado e equipe profissional.",
+    comment: "A palavra para definir a Ohana é CONFIANÇA! Eles se preocupam com todos os detalhes e cuidam com muito amor dos nossos cachorrinhos. Pandora Lúcia já frequenta a escola há mais de um ano e a hospedagem sempre que preciso. Eles fazem várias atividades que ajudam no comportamento e controle emocional dos bichinhos. Tenho total confiança no trabalho desenvolvido por eles!!",
     avatarUrl: "",
   },
   {
-    id: "t5",
-    name: "Bruno T.",
+    id: "g4",
+    name: "Fernanda F.",
     rating: 5,
-    comment: "Hospedagem segura, com monitoramento. Recebi atualizações e meu pet voltou tranquilo.",
+    comment: "A Larissa e o Otávio são incríveis na gestão da Ohana. Eles se dedicam muito aos cachorrinhos. A minha cachorrinha foi para lá bem reativa e medrosa, com traumas de banho e eles têm todo o cuidado com ela para fazer com que isso melhore. Vejo cada vez mais diferença no comportamento dela. Eles são ainda muito organizados, atenciosos e muito criativos, com atividades sempre diferentes para os doguinhos. Sinto que eles fazem tudo com muito amor, o que reflete no trabalho maravilhoso deles.",
     avatarUrl: "",
   },
   {
-    id: "t6",
-    name: "Aline P.",
-    rating: 4,
-    comment: "Tosa impecável e processo bem explicado. Recomendo para quem busca qualidade e carinho.",
+    id: "g5",
+    name: "Naíme Z.",
+    rating: 5,
+    comment: "Perfeita!!!! Espaço limpo, organizado com excelente infraestrutura. A equipe é treinada e capacitada. Os animais fazem atividades educativas. O comportamento do meu cão melhorou completamente! SEMPRE indico!",
+    avatarUrl: "",
+  },
+  {
+    id: "g6",
+    name: "Marcelo G.",
+    rating: 5,
+    comment: "Excelente lugar. Todos têm muito carinho e cuidado com os doguinhos. Minha cadelinha ama ir pra escola e se hospedar lá, o que me dá tranquilidade para poder viajar com tranquilidade. Recomendo demais!",
+    avatarUrl: "",
+  },
+  {
+    id: "g7",
+    name: "Igor A.",
+    rating: 5,
+    comment: "Pessoas incríveis tratam seu Pet com todo carinho e zelo! Possuem grandes conhecimentos de adestramento. Deixamos nosso cãozinho quando viajamos com muita segurança e confiança.",
+    avatarUrl: "",
+  },
+  {
+    id: "g8",
+    name: "Thais N.",
+    rating: 5,
+    comment: "Amamos o carinho e atenção que o Otávio e a Larissa têm com a nossa cachorrinha, além de conhecerem bem sobre o comportamento animal e nos auxiliarem a melhorar o convívio da Stella com outros cachorros e com pessoas, com treinos e atividades para casa! Indicamos sem sombra de dúvidas!",
+    avatarUrl: "",
+  },
+  {
+    id: "g9",
+    name: "Wexley F.",
+    rating: 5,
+    comment: "O melhor local para deixar seu cachorro, além do carinho pelos animais a Ohana conta com treinamento e adestramento. Eles são simplesmente incríveis!",
+    avatarUrl: "",
+  },
+  {
+    id: "g10",
+    name: "Dynz M.",
+    rating: 5,
+    comment: "Melhor lugar pra deixar os doguinhos! Meus cachorros amam e eu tive uma experiência ótima! Com toda certeza voltaremos outras vezes!!!",
+    avatarUrl: "",
+  },
+  {
+    id: "g11",
+    name: "Bárbara C.",
+    rating: 5,
+    comment: "Profissionais capacitados, ótimo espaço. Recomendo muito!",
+    avatarUrl: "",
+  },
+  {
+    id: "g12",
+    name: "Andrea O.",
+    rating: 5,
+    comment: "Melhor lugar para deixar os cães. Eu indico pra todo mundo! Trabalho lindo demais!!!",
+    avatarUrl: "",
+  },
+  {
+    id: "g13",
+    name: "Mariana P.",
+    rating: 5,
+    comment: "Só tenho elogios para a Ohana! Meu filhote canino frequenta a escola. Ele sempre entra pra escola muito feliz! Melhorou demais o comportamento depois que começou a conviver com os amigos e receber as orientações do Tio Otávio e da Tia Larissa! Eles são fantásticos e super criativos com as datas comemorativas! São muito carinhosos e cuidadosos com os nossos docinhos. Super indico!!!",
+    avatarUrl: "",
+  },
+  {
+    id: "g14",
+    name: "Renata V.",
+    rating: 5,
+    comment: "Está sendo uma experiência muito positiva para meu Biduzinho. Os proprietários são muito atenciosos e carinhosos. Agradeço todo cuidado e atenção.",
+    avatarUrl: "",
+  },
+  {
+    id: "g15",
+    name: "Anna Luíza",
+    rating: 5,
+    comment: "Pessoas excepcionalmente incríveis!! Boa recepção, qualidade para os cães e muito carinho envolvido! Está sendo uma ótima oportunidade fazer parte da família Ohana.",
+    avatarUrl: "",
+  },
+  {
+    id: "g16",
+    name: "Noemy T.",
+    rating: 5,
+    comment: "Super recomendo! Lugar de confiança e profissionais capacitados para lidar com seu cão. Nota mil!",
+    avatarUrl: "",
+  },
+  {
+    id: "g17",
+    name: "Camila G.",
+    rating: 5,
+    comment: "O melhor lugar que meus cães já ficaram! Amei o trabalho deles! Simplesmente magnífico!",
+    avatarUrl: "",
+  },
+  {
+    id: "g18",
+    name: "Vagner S.",
+    rating: 5,
+    comment: "Serviço impecável, fora o atendimento, simplesmente maravilhoso.",
+    avatarUrl: "",
+  },
+  {
+    id: "g19",
+    name: "Nivaldo O.",
+    rating: 5,
+    comment: "Excelentes profissionais! Recomendo muito!",
     avatarUrl: "",
   },
 ];
@@ -83,15 +174,20 @@ export default function Testimonials() {
           </h2>
 
           <div className="mx-auto mt-4 h-1.5 w-16 rounded-full bg-primary" />
+
+          <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">
+            Avaliações reais de tutores, publicadas no Google.
+          </p>
         </motion.div>
 
-        <div className="grid gap-4 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
+        {/* Colunas que se encaixam, porque os depoimentos têm tamanhos diferentes */}
+        <div className="columns-1 md:columns-2 lg:columns-3 gap-4 sm:gap-5">
           {testimonials.map((t, idx) => (
             <motion.div
               key={t.id}
               {...fadeUp}
-              transition={{ duration: 0.6, ease: "easeOut", delay: (idx % 3) * 0.05 }}
-              className="rounded-[24px] sm:rounded-[28px] border border-slate-200 bg-white p-5 sm:p-6 shadow-sm hover:shadow-md transition-shadow"
+              transition={{ duration: 0.6, ease: "easeOut" as const, delay: (idx % 3) * 0.05 }}
+              className="mb-4 sm:mb-5 break-inside-avoid rounded-[24px] sm:rounded-[28px] border border-slate-200 bg-white p-5 sm:p-6 shadow-sm hover:shadow-md transition-shadow"
             >
               <div className="flex items-center gap-3">
                 <div

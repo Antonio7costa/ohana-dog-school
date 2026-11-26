@@ -52,8 +52,9 @@ export default function Transport() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" as const }}
             viewport={{ once: true }}
-            className="order-2 lg:order-2 relative"
+            className="order-2 lg:order-2 relative pb-14 sm:pb-20"
           >
+            {/* Foto principal */}
             <div className="aspect-[4/3] rounded-[28px] sm:rounded-[40px] overflow-hidden shadow-2xl border-4 sm:border-8 border-white bg-slate-200 relative group">
               <div className="absolute inset-0 bg-primary/10 mix-blend-multiply z-10 pointer-events-none transition-opacity group-hover:opacity-0" />
 
@@ -61,6 +62,15 @@ export default function Transport() {
                 src="/images/transporte.jpg"
                 alt="Kombi de Transporte Ohana"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              />
+            </div>
+
+            {/* Foto secundária sobreposta */}
+            <div className="absolute bottom-0 right-3 sm:right-6 w-[58%] aspect-[16/10] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white z-20">
+              <img
+                src="/images/transporte1.jpg"
+                alt="Cães passeando na Kombi de transporte da Ohana"
+                className="w-full h-full object-cover"
               />
             </div>
           </motion.div>

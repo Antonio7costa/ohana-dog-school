@@ -23,7 +23,7 @@ const items = [
   {
     icon: Building2,
     title: "Hospedagem Profissional",
-    desc: "Infraestrutura dedicada e segura, superando as limitações da hospedagem domiciliar.",
+    desc: "Infraestrutura completa e segura, superando as limitações da hospedagem domiciliar.",
     color: "text-amber-500",
     bg: "bg-amber-50",
   },
@@ -65,7 +65,7 @@ const items = [
   {
     icon: Coffee,
     title: "Profissional & Acolhedor",
-    desc: "Um ambiente carinhoso que não perde o rigor e a imagem profissional de uma escola.",
+    desc: "Um ambiente carinhoso que não perde o rigor e o profissionalismo de uma escola.",
     color: "text-orange-500",
     bg: "bg-orange-50",
   },

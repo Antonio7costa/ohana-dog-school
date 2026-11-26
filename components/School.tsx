@@ -24,7 +24,7 @@ const item = {
 };
 
 const DESCRICAO =
-  "Na Ohana Dog School, os cães participam de uma rotina planejada com socialização monitorada, atividades físicas e mentais, natação, academia, caça lúdica, agility, enriquecimento ambiental e desenvolvimento comportamental, promovendo mais equilíbrio, bem-estar e qualidade de vida, sempre respeitando a individualidade de cada aluno.";
+  "Na Ohana Dog School, os cães participam de uma rotina planejada com socialização monitorada, atividades físicas e mentais, natação, academia, caça lúdica, agility, enriquecimento ambiental e treinos individuais e em grupo, promovendo mais equilíbrio, bem-estar e qualidade de vida, sempre respeitando a individualidade de cada aluno.";
 
 export default function School() {
   return (
@@ -138,7 +138,7 @@ export default function School() {
                   <Brain className="h-6 w-6 text-primary shrink-0" /> Treinos Especializados
                 </h4>
                 <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                  Trabalhamos com treinos estruturados de <strong>obediência, limite, autocontrole</strong>, tanto em sessões individuais para foco total quanto em grupos para praticar o comportamento em situações reais.
+                  Realizamos treinos individuais e em grupo, voltados para obediência, limite e autocontrole.
                 </p>
               </motion.div>
 

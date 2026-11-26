@@ -16,7 +16,7 @@ const destaques = [
   "Avaliação comportamental individual",
   "Equipe capacitada",
   "Monitoramento humano 24 horas",
-  "App com acompanhamento real",
+  "App com notificações em tempo real",
   "Grupos por porte e nível de energia",
 ];
 
