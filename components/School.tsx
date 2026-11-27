@@ -5,20 +5,7 @@ import { motion } from "framer-motion";
 import { PawPrint, Calendar, Droplets, Dumbbell, Brain, Users, Dog, Sparkles, Bone, Search, Award, Activity } from "lucide-react";
 import { whatsappLink } from "../lib/whatsapp";
 
-function TwoDogs({ className = "", strokeWidth = 1 }: IconProps) {
-  return (
-    <span className={`relative inline-block ${className}`}>
-      <Dog
-        className="absolute bottom-0 left-0 h-[72%] w-[72%] opacity-60 -scale-x-100"
-        strokeWidth={strokeWidth}
-      />
-      <Dog
-        className="absolute right-0 top-0 h-[85%] w-[85%]"
-        strokeWidth={strokeWidth}
-      />
-    </span>
-  );
-}
+type IconProps = { className?: string; strokeWidth?: number };
 
 function Ball({ className, strokeWidth = 2 }: IconProps) {
   return (
@@ -178,7 +165,7 @@ export default function School() {
 
               <motion.div variants={item} className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
                 {[
-                  { icon: TwoDogs, label: "Socialização" },
+                  { icon: Dog, label: "Socialização" },
                   { icon: Droplets, label: "Natação" },
                   { icon: Dumbbell, label: "Aucademia" },
                   { icon: Bone, label: "Enriquecimento ambiental" },
