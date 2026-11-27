@@ -141,7 +141,7 @@ export default function About() {
             </div>
             <h3 className="text-xl font-bold text-slate-900 mb-3 sm:mb-4">O que nos move</h3>
             <p className="text-slate-600 text-sm space-y-3 flex flex-col">
-              <span>Vê-los aprender a lidar com as emoções, conquistar independência e voltar a ter qualidade de vida é nossa maior recompensa.</span>
+              <span>Vê-los aprender a lidar com as emoções, conquistar independência emocional e voltar a ter qualidade de vida é nossa maior recompensa.</span>
               <span>São essas histórias que nos motivam a evoluir todos os dias.</span>
             </p>
           </motion.div>

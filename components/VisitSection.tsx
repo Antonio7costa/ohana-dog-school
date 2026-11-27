@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { MapPin, Calendar, Camera, ShieldCheck, Store, Dumbbell, Droplets, Home, MessageCircle } from "lucide-react";
+import { MapPin, Calendar, Camera, ShieldCheck, Store, Dumbbell, Droplets, Home, MessageCircle, Sparkles } from "lucide-react";
 import { whatsappLink } from "../lib/whatsapp";
 
 const fadeUp = {
@@ -28,7 +28,7 @@ const item = {
 
 const visitItems = [
   { icon: Store, text: "Nossa recepção com lojinha" },
-  { icon: Droplets, text: "O SPA Pet" },
+  { icon: Sparkles, text: "O SPA Pet" },
   { icon: Dumbbell, text: "A Aucademia" },
   { icon: Home, text: "Um de nossos pátios de atividades (quando disponível)" },
   { icon: ShieldCheck, text: "Nosso escritório administrativo" },

@@ -2,8 +2,42 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { PawPrint, Calendar, Droplets, Dumbbell, Brain, Users, Sparkles, Bone, Search, Award, Activity } from "lucide-react";
+import { PawPrint, Calendar, Droplets, Dumbbell, Brain, Users, Dog, Sparkles, Bone, Search, Award, Activity } from "lucide-react";
 import { whatsappLink } from "../lib/whatsapp";
+
+function TwoDogs({ className = "", strokeWidth = 1 }: IconProps) {
+  return (
+    <span className={`relative inline-block ${className}`}>
+      <Dog
+        className="absolute bottom-0 left-0 h-[72%] w-[72%] opacity-60 -scale-x-100"
+        strokeWidth={strokeWidth}
+      />
+      <Dog
+        className="absolute right-0 top-0 h-[85%] w-[85%]"
+        strokeWidth={strokeWidth}
+      />
+    </span>
+  );
+}
+
+function Ball({ className, strokeWidth = 2 }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <circle cx="12" cy="12" r="9" />
+      <path d="M5.64 5.64C10 9 10 15 5.64 18.36" />
+      <path d="M18.36 5.64C14 9 14 15 18.36 18.36" />
+    </svg>
+  );
+}
 
 const fadeUp = {
   initial: { opacity: 0, y: 20 },
@@ -144,12 +178,12 @@ export default function School() {
 
               <motion.div variants={item} className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
                 {[
-                  { icon: Users, label: "Socialização" },
+                  { icon: TwoDogs, label: "Socialização" },
                   { icon: Droplets, label: "Natação" },
                   { icon: Dumbbell, label: "Aucademia" },
                   { icon: Bone, label: "Enriquecimento ambiental" },
                   { icon: Sparkles, label: "SPA" },
-                  { icon: Search, label: "Caça lúdica" },
+                  { icon: Ball, label: "Caça lúdica" },
                   { icon: Award, label: "Treinos Comportamentais" },
                   { icon: Activity, label: "Agility" },
                 ].map((it, idx) => (
